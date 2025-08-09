@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Tesla Model 2",
+    "registrationNumber": "ABC-123",
+    "type": "luxury",
+    "price": "35000",
+    "status": "Inspection",
+    "entryDate": "2025-08-05T22:02:41.858Z",
+    "image": "1754431361850.png",
+    "year": "2020"
+  },
+  {
+    "name": "Fiat 500-2",
+    "registrationNumber": "0523487555",
+    "type": "economical",
+    "price": "469999",
+    "status": "Sold",
+    "entryDate": "2025-08-05T22:06:23.657Z",
+    "image": "1754431583655.jpeg",
+    "year": "2025"
+  },
+  {
+    "name": "Honda Civic-5",
+    "registrationNumber": "DZ-15000",
+    "type": "economical",
+    "price": "3500000",
+    "year": "2020",
+    "status": "Available",
+    "entryDate": "2025-08-07T13:26:06.367Z",
+    "image": "1754573166353.jpeg"
+  },
+  {
+    "name": "fiat 500 x2",
+    "registrationNumber": "DZ-56342",
+    "type": "economical",
+    "price": "3100000",
+    "year": "2022",
+    "status": "Sold",
+    "entryDate": "2025-08-07T13:33:01.806Z",
+    "image": "1754573581798.jpeg"
+  },
+  {
+    "name": "Peugeot 208",
+    "registrationNumber": "DZ-44221",
+    "type": "economical",
+    "price": "2050000",
+    "year": "2021",
+    "status": "Sold",
+    "entryDate": "2025-08-07T13:41:06.618Z",
+    "image": "1754574066610.jpg"
+  },
+  {
+    "name": "Peugeot 208",
+    "registrationNumber": "DZ-4444555",
+    "type": "economical",
+    "price": "25000000",
+    "year": "2025",
+    "status": "Available",
+    "entryDate": "2025-08-07T13:53:40.026Z",
+    "image": "1754574820023.jpg"
+  },
+  {
+    "name": "Toyota",
+    "registrationNumber": "DZ-24891",
+    "type": "economical",
+    "price": "5800000",
+    "year": "2023",
+    "status": "Available",
+    "entryDate": "2025-08-09T21:21:53.720Z",
+    "image": "1754774513715.png"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "registrationNumber": "ABC-123",
+    "inspectionDate": "2025-08-05T22:49:05.692Z",
+    "issues": [
+      "Oil leak",
+      "Brake wear"
+    ],
+    "repairCost": 70000,
+    "status": "In Progress"
+  },
+  {
+    "registrationNumber": "DZ-15000",
+    "inspectionDate": "2025-08-07",
+    "issues": [
+      "Brake pads worn",
+      "Battery weak"
+    ],
+    "repairCost": 3000,
+    "status": "Passed"
+  },
+  {
+    "registrationNumber": "DZ-4444555",
+    "inspectionDate": "2025-08-08",
+    "issues": [
+      "Brake pads worn",
+      "Battery weak"
+    ],
+    "repairCost": 4000,
+    "status": "Passed"
+  }
+]

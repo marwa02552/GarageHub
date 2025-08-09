@@ -1,0 +1,35 @@
+[
+  {
+    "registrationNumber": "0523487555",
+    "saleDate": "2025-08-10",
+    "salePrice": 2800000,
+    "customer": {
+      "fullName": "Ali Hussein",
+      "phone": "0551234567",
+      "address": "24 Avenue de l’ALN, Oran, 31000, Algérie"
+    },
+    "paymentMethod": "Credit Card"
+  },
+  {
+    "registrationNumber": "DZ-56342",
+    "saleDate": "2025-08-21",
+    "salePrice": 37000000,
+    "customer": {
+      "fullName": "mohammed",
+      "phone": "05236222000",
+      "address": "Rue Didouche Mourad, Belouizdad, Algiers"
+    },
+    "paymentMethod": "Cash"
+  },
+  {
+    "registrationNumber": "DZ-44221",
+    "saleDate": "2025-08-07",
+    "salePrice": 2940000,
+    "customer": {
+      "fullName": "amine",
+      "phone": "0525224498",
+      "address": "Rue Didouche Mourad, Belouizdad, Algiers"
+    },
+    "paymentMethod": "Cash"
+  }
+]
